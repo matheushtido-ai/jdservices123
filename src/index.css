@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  
+  --color-brand-navy: #06185F;
+  --color-brand-navy-light: #071B68;
+  --color-brand-blue: #009CEB;
+  --color-brand-electric: #00A8F5;
+  --color-brand-green: #8CC63F;
+  --color-brand-lime: #9AD329;
+}
+
+/* Custom interactive and style assets */
+.diagonal-bg {
+  background: linear-gradient(135deg, #06185F 0%, #0A2C8F 100%);
+}
+.sparkle-glow {
+  filter: drop-shadow(0 0 12px rgba(140, 198, 63, 0.8));
+}
+
+.blue-glow {
+  filter: drop-shadow(0 0 15px rgba(0, 156, 235, 0.4));
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 0.95; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 4s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #009CEB;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06185F;
+}

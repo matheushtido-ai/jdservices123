@@ -1,0 +1,6 @@
+{
+  "name": "JD Services Cleaning",
+  "description": "Professional residential, commercial, condominium, construction, window, and upholstery cleaning services. Clean Spaces. Better Places. Every Time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
